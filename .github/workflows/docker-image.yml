@@ -27,7 +27,7 @@ jobs:
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: >
-        mvn -e --batch-mode org.sonarsource.scanner.maven:sonar-maven-plugin:5.8.0.7211:sonar
+        mvn -e --batch-mode org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382:sonar
         -Dsonar.projectKey=halversondm_spring-cloud-kube
         -Dsonar.organization=halversondm
         -Dsonar.host.url=https://sonarcloud.io
